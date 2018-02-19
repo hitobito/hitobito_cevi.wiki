@@ -1,9 +1,9 @@
-Fragen und Antworten zur Cevi.DB
+# Fragen und Antworten zur Cevi.DB
 Im folgenden findest du diverse Fragen und Antworten zur Cevi.DB. Auf unserem YouTube-Channel findest du zudem diverse Video-Anleitungen.
 
-Allgemeines
+## Allgemeines
 
-Empfohlene Struktur einer Ortsgruppe
+### Empfohlene Struktur einer Ortsgruppe
 
 Ihr müsst selbst herausfinden, welche Struktur für euch am Besten passt. Einige Hinweise aufgrund unserer bisherigen Erfahrungen:
 
@@ -11,23 +11,23 @@ Führt die Männer und die Frauen-Abteilung als ein gemeinsames Arbeitsgebiet. (
 Erstellt für jede Gruppe/Stufe eine eigene Gruppe vom Typ “Stufe” direkt unter dem Arbeitsgebiet. Falls ihr möchtet könnt ihr hier das Geschlecht durch ein (F) oder (M) kennzeichnen.
 Erstellt mindestens eine Gruppe vom Typ “Extern” für Ehemalige, Unterstützer und Freunde. (Hier könnt ihr auch eure Gotten/Göttis eintragen.) Die Gruppe “Extern” wird beim Bestand nicht gezählt.
 Vermeidet es viele Gruppen mit wenigen Mitgliedern anzulegen. (Wenn ihr kein riesiges Leiterteam habt, lohnt es sich z.B. nicht eine Gruppe vom Typ “Team” anzulegen.)
-Gibt es eine Übersicht zu den Rollen und ihren Berechtigungen?
+### Gibt es eine Übersicht zu den Rollen und ihren Berechtigungen?
 
 Ja: Übersicht der Berechtigungen der verschiedenen Rollen.
 
-Hinweise zur Suche
+### Hinweise zur Suche
 
 Suche möglichst nach eindeutigen Namen (z.B. dem Namen der Ortsgruppe) eine Suche nach “Ehemalige” oder “David” wird wohl sehr viele Treffer ergeben.
 Im Such-Feld kann nach allen Angaben gesucht werden (Email, Telefonnummern, AHV). Es erscheinen aber nur Einträge, bei denen du auch Lese-/Schreibrechte hast.
-Kann ich verhindern, dass sich ein Teilnehmer/Leiter selbst in der DB einloggen kann?
+### Kann ich verhindern, dass sich ein Teilnehmer/Leiter selbst in der DB einloggen kann?
 
 Ja. In die DB kann sich nur einloggen, wer eine Haupt E-Mail eingetragen hat. Wenn du die Haupt E-Mail leer lässt und die Adresse stattdessen unter “Weitere E-Mails” erfasst (“Versand” Häkchen nicht vergessen), kann sich die Person nicht selbst in die DB einloggen.
 
-Wie kann ich einen aktiven Filter speichern?
+### Wie kann ich einen aktiven Filter speichern?
 
 Wenn du bei aktivem Filter im unter “Weitere Ansichten” den Eintrag “Neuer […] Filter” wählst, wird der aktive Filter angezeigt und du kannst ihn speichern.
 
-Wer wird alles in der Statistik erfasst? Für wen wird der Mitgliederbeitrag verrechnet?
+### Wer wird alles in der Statistik erfasst? Für wen wird der Mitgliederbeitrag verrechnet?
 
 In der Statistik werden folgende Einträge nicht gezählt:
 
@@ -37,13 +37,13 @@ Ein Kontakt wird nur einmal gezählt, auch wenn er mehrere Rollen zugewiesen hat
 
 Grundsätzlich wird für alle von der Statistik erfassten Personen ein Mitgliederbeitrag eingefordert. Der Mitgliederbeitrag wird aber nicht automatisch verrechnet. Die Regionalverbände können zum Beispiel für bestimmte Altersgruppen Sonderregeln vorsehen.
 
-Gruppen
+## Gruppen
 
-Wie kann ich ein neues Arbeitsgebiet eröffnen?
+### Wie kann ich ein neues Arbeitsgebiet eröffnen?
 
 Um ein neues Arbeitsgebiet anzulegen brauchst du die Rolle “Administrator/-in Cevi DB” auf Stufe deiner Ortsgruppe. Falls in eurer Ortsgruppe niemand diese Rolle hat oder die entsprechende Person verschollen ist, meldet euch bei der Geschäftsstelle.
 
-Wie soll ein Cevi-E (oder andere Ehemalige) erfasst werden?
+### Wie soll ein Cevi-E (oder andere Ehemalige) erfasst werden?
 
 Ihr habt verschiedene Möglichkeiten einen Cevi-E zu erfassen. Ihr könnt ihn als Gruppe vom Typ “Team” oder als Gruppe vom Typ “Extern” führen. Für einen aktiven Cevi-E ist es aber wohl am sinnvollsten ein eigenes Arbeitsgebiet zu eröffnen. Der Entscheid ob ihr Cevi-E Mitglieder als Team/Stufe oder als Externe führt, wirkt sich sowohl auf euren Kopfbatzen wie auch auf die Leistungen des Regionalverbands für diese Personen aus (das folgende gilt für den RV ZH-SG-GL):
 
@@ -51,20 +51,20 @@ Team/Stufe: In diesem Fall müsst ihr für die Cevi-E Mitglieder Kopfbatzen beza
 Externe: In diesem Fall verrechnen wir euch nichts für die Cevi-E Mitglieder. Sie erhalten aber auch keine Leistungen vom Regionalverband.
 Ihr könnte natürlich auch beide Gruppentypen führen und die Mitglieder selbst entscheiden lassen. Wenn ihr den Kopfbatzen euren Cevi-E Mitgliedern weiter verrechnet, ist das für diese immer noch günstiger als direkt Passiv-Mitglied beim RV zu werden.
 
-Muss ich im Verein eine separate Gruppe für den Vorstand erstellen?
+### Muss ich im Verein eine separate Gruppe für den Vorstand erstellen?
 
 Wir denken, das wäre sinnvoll. Ihr könnt aber beinahe alle Rechte der Vorstandsmitglieder auch ohne Vorstand abbilden:
 
 Die Rolle “Präsident” hat die gleichen Rechte wie der Adressverantwortliche (lesen und schreiben aller Gruppen/Kontakte des Vereins). Im Gegensatz zum Adressverantwortlichen kann der Präsident aber von anderen Präsidenten, ALs, … gesehen werden.
 Alle anderen Vorstandsmitglieder haben die gleichen Rechte wie ein “Freier Mitarbeiter” (lesen aller Gruppen/Kontakte des Vereins)
 Zusätzlich kann der Finanzverantwortliche die Kontakte in allen Spendergruppen sehen. Das kannst du aber auch erreichen, indem du ihn dort als Spendenverwalter einträgst.
-Verschieben von Gruppen
+### Verschieben von Gruppen
 
 Gruppen lassen sich beinahe beliebig in der Datenbank verschieben. Die angezeigten Ziele hängen von den eigenen Rechten ab. Bei Sonderwünschen bitte die DB-Administratoren kontaktieren: cevidb@cevi.ch
 
-Daten und Rollen
+## Daten und Rollen
 
-Wie kann die Familiensituation abgebildet werden?
+### Wie kann die Familiensituation abgebildet werden?
 
 Grundsätzlich lassen sich in der CeviDB (noch) keine Beziehungen zwischen Kontakten abbilden. Für besondere Anforderungen an Versande gibt es verschiedene Optionen. Diese sind leider alle mit Mehraufwand verknüpft. Aufgrund der vielen unterschiedlichen Familiensituationen ist eine automatische Lösung leider nicht möglich.
 
@@ -77,19 +77,19 @@ Komplexe Wünsche: Für jeden Versand kann die Adressliste auch als CSV-Datei ex
 Versand an die Eltern/Eltern mit anderem Name als die Kinder
 Im Serienbrief werden die Felder “Anrede Eltern” und “Name Eltern” verwendet. Beides sind normale Text-Felder, du kannst dort auch mehr als ein Name eintragen. (z.B. “Familie”, “Müller und Meier”)
 Alle Eltern werden in der “Eltern” Gruppe erfasst und der Versand wird nur an diese gesendet.
-Wie mache ich einen Teilnehmer zu einem Leiter?
+### Wie mache ich einen Teilnehmer zu einem Leiter?
 
 Um die Rolle einer Person zu ändern, klickst du bei der Rolle auf das Icon mit dem Stift. Danach kannst du die Rolle und die Gruppe anpassen.
 
 Wenn neben der Rolle kein Icon mit Stift zu sehen ist, dann fehlen dir die nötigen Rechte. Wende dich an den “Administrator Cevi DB” deiner Abteilung oder die Geschäftsstelle deiner Region.
 
-Wie kann ich eine Rolle löschen?
+### Wie kann ich eine Rolle löschen?
 
 Wenn du eine Rolle löschen kannst, erscheint neben der Rollenbezeichnung ein Icon mit einem Papierkorb. Um die Rolle zu löschen, musst du dann einfach auf das Papierkorb-Icon klicken.
 
 Ob du eine Rolle löschen kannst, hängt von deinen Rechten ab. Einige Rollen wie z.B. Abteilungsleiter kann dir zudem nur jemand anderes löschen (z.B. der neue AL oder das Seki).
 
-Ich habe einer Person alle Rollen gelöscht, nun ist sie verschwunden!
+### Ich habe einer Person alle Rollen gelöscht, nun ist sie verschwunden!
 
 Die Person ist noch nicht ganz verschwunden. Du findest sie sicher noch unter “Ohne Rollen”. Du kannst die Person ganz normal wieder zu deiner Gruppe hinzufügen:
 
