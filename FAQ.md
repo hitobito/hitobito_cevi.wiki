@@ -1,3 +1,5 @@
+kopie von [cevi wiki FAQ](https://share.cevi-zhshgl.ch/dokuwiki/doku.php?id=db:faq)
+
 # Fragen und Antworten zur Cevi.DB
 Im folgenden findest du diverse Fragen und Antworten zur Cevi.DB. Auf unserem YouTube-Channel findest du zudem diverse Video-Anleitungen.
 
